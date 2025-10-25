@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1072796648523",
+    "project_id": "wipe-remoto-bb8b8",
+    "storage_bucket": "wipe-remoto-bb8b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072796648523:android:bf8c18e6068a6f6f0bf9ce",
+        "android_client_info": {
+          "package_name": "com.example.seguridad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMra28rRMCGR6bjjJa-Nrv5jVQeQlYlWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

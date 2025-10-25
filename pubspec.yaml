@@ -1,0 +1,36 @@
+# El nombre de tu aplicación (¡ESTO FALTABA!)
+name: seguridad
+description: "Una aplicación de demostración de borrado remoto."
+
+# Esto evita que publiques tu app por accidente
+publish_to: 'none' 
+
+# La versión de tu app
+version: 1.0.0+1
+
+# El SDK de Dart
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Tus dependencias
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.32.0
+  firebase_messaging: ^14.9.4
+
+  # Almacenamiento de datos (simulado)
+  shared_preferences: ^2.2.3
+
+# Dependencias de desarrollo
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+  flutter_lints: ^3.0.0
+
+# Configuración específica de Flutter
+flutter:
+  uses-material-design: true
